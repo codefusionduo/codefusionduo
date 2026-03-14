@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on youtube  And freelancing<br>🤝 I’m looking for help with Ai<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on youtube <br>🤝 I’m looking for help with Ai<br>💬 Ask me about coding <br>⚡ Fun fact
 
 
 ## 🌐 Socials:
