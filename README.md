@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on youtube <br> 💬 Ask me about coding <br>⚡ Fun fact
+🔭 I’m currently working on youtube <br> 💬 Ask me about coding <br>⚡ Fun fact I am your DAD
 
 
 ## 🌐 Socials:
